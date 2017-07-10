@@ -78,6 +78,7 @@ _planning your app_
 Have the log in viewController set up with Firebase, in order to keep data of the logged in e-mail.
 Finish the interface - have all of viewControllers on main.storyboard ready, focus on ChoresViewController first
 
+
 #### Week 2
 _finishing a usable build_
 * [goals for the week, should be finishing a usable app]
