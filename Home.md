@@ -1,0 +1,99 @@
+Welcome to the ChoreMates-iOS wiki!
+
+
+## Table of Contents
+  * [App Design](#app-design)
+    * [Objective](#objective)
+    * [Audience](#audience)
+    * [Experience](#experience)
+  * [Technical](#technical)
+    * [Screens](#Screens)
+    * [External services](#external-services)
+    * [Views, View Controllers, and other Classes](#Views-View-Controllers-and-other-Classes)
+  * [MVP Milestones](#mvp-milestones)
+    * [Week 1](#week-1)
+    * [Week 2](#week-2)
+    * [Week 3](#week-3)
+    * [Week 4](#week-4)
+    * [Week 5](#week-5)
+    * [Week 6](#week-6)
+
+---
+
+### App Design
+
+#### Objective
+[explain the goal of the app]
+Organize chores by having them done by a roomate on an agreed date.
+
+#### Audience
+[who is this app targeting?]
+Anyone with roomates, family/ who is in fraternity/sorority
+
+#### Experience
+[how will your users interact with this app?]
+Create a group, inviting each other with e-mail.
+Designate a chore to a person, add the chore name/title and date it is due. 
+Check it if it's complete, otherwise, it will have a ? on the checkmark.
+
+You can see who is doing their chores looking at their scores (good if +,
+bad if they are in the -).
+
+[Back to top ^](#)
+
+---
+
+### Technical
+
+#### Screens
+* [list the different screens used in the app]
+
+#### External services
+* [list which APIs or external services will your app use?]
+
+#### Views, View Controllers, and other Classes
+* Views
+  * [list all views you will need]
+Log In, Chores, Weekly Calendar, Housemates, Account Setting
+* View Controllers
+  * [list all view controllers you will need]
+LoginViewController, WeeklyCalendarViewController, AddChoreViewController, ChoresViewController, HousematesViewController, AccountSettingViewController
+* Other Classes
+  * [list any other classes you will need]
+Users.swift, chores.swift, calendar.swift,
+
+#### Data models
+* [list all Firebase data models your app will need]
+
+[Back to top ^](#)
+
+---
+
+### MVP Milestones
+[The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
+
+#### Week 1
+_planning your app_
+* [goals for the week]
+Have the log in viewController set up with Firebase, in order to keep data of the logged in e-mail.
+Finish the interface - have all of viewControllers on main.storyboard ready, focus on ChoresViewController first
+
+#### Week 2
+_finishing a usable build_
+* [goals for the week, should be finishing a usable app]
+
+#### Week 3
+* [goals for the week]
+
+#### Week 4
+* [goals for the week, should be finishing all core features]
+
+#### Week 5
+_starting the polish_
+* [goals for the week]
+
+#### Week 6
+_submitting to the App Store_
+* [goals for the week, should be finishing the polish -- demo day on Saturday!]
+
+[Back to top ^](#)
