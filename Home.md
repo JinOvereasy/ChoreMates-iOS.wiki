@@ -78,10 +78,15 @@ _planning your app_
 Have the log in viewController set up with Firebase, in order to keep data of the logged in e-mail.
 Finish the interface - have all of viewControllers on main.storyboard ready, focus on ChoresViewController first
 
+Which one do I work on first? The core functionality - Calendar, adding chore
+OR
+Having the Log in working first, with Firebase?
+
 
 #### Week 2
 _finishing a usable build_
 * [goals for the week, should be finishing a usable app]
+How to keep a group of housemates by e-mail referrals.
 
 #### Week 3
 * [goals for the week]
