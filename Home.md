@@ -91,6 +91,9 @@ How to keep a group of housemates by e-mail referrals.
 Done - I was able to use Firebase for log in, sign up, and resetting passwords.
 However, I haven't gotten to the ChoresViewController yet. I'll need to finish the UI on the storyboard and link all of the buttons, and figure out how to store the data and sync it on Firebase
 
+I was able to embed a Navigation controller in front of the log in view controller in order to delete
+excess NV Controllers in front of all the tab bars.
+
 #### Week 3
 * [goals for the week]
 
