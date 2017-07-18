@@ -88,6 +88,9 @@ _finishing a usable build_
 * [goals for the week, should be finishing a usable app]
 How to keep a group of housemates by e-mail referrals.
 
+Done - I was able to use Firebase for log in, sign up, and resetting passwords.
+However, I haven't gotten to the ChoresViewController yet. I'll need to finish the UI on the storyboard and link all of the buttons, and figure out how to store the data and sync it on Firebase
+
 #### Week 3
 * [goals for the week]
 
