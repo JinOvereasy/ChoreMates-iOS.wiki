@@ -91,8 +91,50 @@ How to keep a group of housemates by e-mail referrals.
 Done - I was able to use Firebase for log in, sign up, and resetting passwords.
 However, I haven't gotten to the ChoresViewController yet. I'll need to finish the UI on the storyboard and link all of the buttons, and figure out how to store the data and sync it on Firebase
 
-I was able to embed a Navigation controller in front of the log in view controller in order to delete
+- I was able to embed a Navigation controller in front of the log in view controller in order to delete
 excess NV Controllers in front of all the tab bars.
+
+- Have a single viewController to Add and Edit a chore.
+- Parts of the ^ = Have a textField for the chore title, assignment: a person, next Due: today/ Thur Jul 20, 
+
+Core functions - 
+AllChoresViewController 
+- hard coded/dummy data in the tableView . [Several hours]
+
+- how would i structure Firebase? [An hour (look at Makestagram)]
+
+- Need Service struct for every type of object
+
+- first section is my chores. An hour
+- Second one includes chores of other housemates 
+two arrays, one is the user's chore array, the second is other's array.
+    
+
+Add/EditChoreViewController
+
+[creating groups]
+
+Side/ Optional 
+HousematesViewController
+NextDueViewController
+
+========
+FIREBASE STRUCTURE
+name of the user
+their email
+password
+
+group name is unique
+// group password
+- root
+    - groups
+        - group id
+            - users
+                - user 1
+                    - name
+                    - email
+                - user 2
+
 
 #### Week 3
 * [goals for the week]
