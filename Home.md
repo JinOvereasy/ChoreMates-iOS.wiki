@@ -101,16 +101,26 @@ Core functions -
 AllChoresViewController 
 - hard coded/dummy data in the tableView . [Several hours]
 
-- how would i structure Firebase? [An hour (look at Makestagram)]
+- how would i structure Firebase? [An hour, look at Makestagram]
 
-- Need Service struct for every type of object
+- Need Service struct for every type of object [Check out Makestagram's Struct class]
 
-- first section is my chores. An hour
+- first section is my chores. [An hour]
+
 - Second one includes chores of other housemates 
 two arrays, one is the user's chore array, the second is other's array.
+[To think of how to do data structure for this... o m g
+Would I use if/else statements to check of the Assignment will be my name, if so, 
+]
     
 
 Add/EditChoreViewController
+- Parts of the ^ = 
+1. Have a textField for the chore title [1 Hour]
+2. Button assignment: a person -> Assignment viewController [Oh jesus, a whole day?]
+3. next Due: today/ Thur Jul 20,  -> Next Due viewController with a UIDatePicker?  [most likely, a day]
+
+
 
 [creating groups]
 
