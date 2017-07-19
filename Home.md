@@ -97,6 +97,7 @@ excess NV Controllers in front of all the tab bars.
 - Have a single viewController to Add and Edit a chore.
 - Parts of the ^ = Have a textField for the chore title, assignment: a person, next Due: today/ Thur Jul 20, 
 
+
 Core functions - 
 AllChoresViewController 
 - hard coded/dummy data in the tableView . [Several hours]
@@ -121,29 +122,35 @@ Add/EditChoreViewController
 3. next Due: today/ Thur Jul 20,  -> Next Due viewController with a UIDatePicker?  [most likely, a day]
 
 
-
 [creating groups]
 
 Side/ Optional 
 HousematesViewController
 NextDueViewController
 
+
 ========
 FIREBASE STRUCTURE
-name of the user
-their email
-password
+- name of the user
+- their email
+- password
 
-group name is unique
-// group password
+Is it possible to group them by email invitation? If not,
+group id (group name is unique, there cannot be same group id)
+^ used for putting users into the same household. 
+
 - root
-    - groups
-        - group id
+    - groups 
+        - group #1 (id = huehue)
             - users
                 - user 1
                     - name
                     - email
                 - user 2
+                    - name
+                    - email
+        - group #2 (id = Dwight 108)
+
 
 
 #### Week 3
