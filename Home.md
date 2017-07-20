@@ -98,7 +98,7 @@ excess NV Controllers in front of all the tab bars.
 - Parts of the ^ = Have a textField for the chore title, assignment: a person, next Due: today/ Thur Jul 20, 
 
 
-####Week 3
+####Week 2
 Wednesday
 
 - [x] how would i structure Firebase? [An hour, look at Makestagram]
@@ -117,7 +117,7 @@ Friday
 - [ ] detail VC - implement own picker view [2h]
 - [ ] detail VC - write logic for day button actions [1 - 2h]
 
-####Week 4
+####Week 3
 Monday
 
 - [ ] detail VC - set up unwind segue in storyboard (refer to make notes tutorial) [30m]
@@ -132,7 +132,24 @@ Would I use if/else statements to check of the Assignment will be my name, if so
 
 Tuesday
 
-- [ ] 
+- [ ] chore S - implement getChore [2-3 hours]
+- [ ] chore S - implement add/editChore [2-3 hours]
+
+Wednesday
+
+- [ ] chore S - implement deleteChore [2-3 hours]
+- [ ] group S - figure out how to implement group creation/joining (ask instructor to help if needed) [1h]
+
+Thursday
+
+- [ ] group S - implement addGroup [2h]
+- [ ] group S - implement addUser(toGroup:) [2h]
+
+Friday
+
+- [ ] implement login with groups [4h]
+   - [ ] storyboard + outlets [1h]
+   - [ ] refactoring existing user signup [2-3h]
 
 DetailChoreViewController
 - Parts of the ^ = 
