@@ -99,6 +99,7 @@ excess NV Controllers in front of all the tab bars.
 
 
 ####Week 2
+
 Wednesday
 
 - [x] how would i structure Firebase? [An hour, look at Makestagram]
@@ -118,6 +119,7 @@ Friday
 - [ ] detail VC - write logic for day button actions [1 - 2h]
 
 ####Week 3
+
 Monday
 
 - [ ] detail VC - set up unwind segue in storyboard (refer to make notes tutorial) [30m]
@@ -152,6 +154,7 @@ Friday
    - [ ] refactoring existing user signup [2-3h]
 
 ####Week 4
+
 Monday
 
 - [ ] integrating FB - add/edit chore service fxn with detail chore VC [2-3h]
@@ -174,6 +177,7 @@ Thursday
 Friday
 
 ####Week 5
+
 _submitting to app store_
 _prepare pitch for demo day_
 
