@@ -106,7 +106,7 @@ Wednesday
 Thursday
 AllChoresViewController 
 
-- [ ] Need Service struct for every type of object [Check out Makestagram's Struct class]
+- [x] Need Service struct for every type of object [Check out Makestagram's Struct class]
 - [ ] hard coded/dummy data in the tableView . [Several hours]
 
 Friday
@@ -132,7 +132,7 @@ Would I use if/else statements to check of the Assignment will be my name, if so
 
 Tuesday
 
-- [ ] chore S - implement getChore [2-3 hours]
+- [ ] chore S - implement getChores(forGroup:) [2-3 hours]
 - [ ] chore S - implement add/editChore [2-3 hours]
 
 Wednesday
@@ -151,14 +151,31 @@ Friday
    - [ ] storyboard + outlets [1h]
    - [ ] refactoring existing user signup [2-3h]
 
-DetailChoreViewController
-- Parts of the ^ = 
-1. Have a textField for the chore title [1 Hour]
-2. Button assignment: a person -> Assignment viewController [Oh jesus, a whole day?]
-3. next Due: today/ Thur Jul 20,  -> Next Due viewController with a UIDatePicker?  [most likely, a day]
+####Week 4
+Monday
 
+- [ ] integrating FB - add/edit chore service fxn with detail chore VC [2-3h]
+   - do almost all of this task in the prepare(forSegue:) function
+- [ ] integrating FB - downloading chores data in all chores VC [1-2h]
+   - mostly in viewDidLoad()
 
-[creating groups]
+Tuesday
+
+- [ ] deleting chores - delete button + outlet [few m]
+- [ ] deleting chores - implement local delete function [1h]
+- [ ] deleting chores - integrate with FB fxn implemented before
+
+**** DONE WITH MVP!! ****
+
+Wednesday
+
+Thursday
+
+Friday
+
+####Week 5
+_submitting to app store_
+_prepare pitch for demo day_
 
 Side/ Optional 
 HousematesViewController
@@ -193,18 +210,6 @@ group id (group name is unique, there cannot be same group id)
                     - date of beginning of week : true/false
 
 
-#### Week 3
-* [goals for the week]
 
-#### Week 4
-* [goals for the week, should be finishing all core features]
-
-#### Week 5
-_starting the polish_
-* [goals for the week]
-
-#### Week 6
-_submitting to the App Store_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
 
 [Back to top ^](#)
