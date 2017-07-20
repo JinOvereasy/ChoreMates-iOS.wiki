@@ -98,24 +98,43 @@ excess NV Controllers in front of all the tab bars.
 - Parts of the ^ = Have a textField for the chore title, assignment: a person, next Due: today/ Thur Jul 20, 
 
 
-Core functions - 
+####Week 3
+Wednesday
+
+- [x] how would i structure Firebase? [An hour, look at Makestagram]
+
+Thursday
 AllChoresViewController 
-- hard coded/dummy data in the tableView . [Several hours]
 
-- how would i structure Firebase? [An hour, look at Makestagram]
+- [ ] Need Service struct for every type of object [Check out Makestagram's Struct class]
+- [ ] hard coded/dummy data in the tableView . [Several hours]
 
-- Need Service struct for every type of object [Check out Makestagram's Struct class]
+Friday
 
-- first section is my chores. [An hour]
+- [x] detail view controller - laid in storyboard
+- [ ] detail VC - connect outlets and actions [a few minutes]
+- [ ] detail VC - follow/real through tutorial on picker view [30m - 1h]
+- [ ] detail VC - implement own picker view [2h]
+- [ ] detail VC - write logic for day button actions [1 - 2h]
 
-- Second one includes chores of other housemates 
+####Week 4
+Monday
+
+- [ ] detail VC - set up unwind segue in storyboard (refer to make notes tutorial) [30m]
+- [ ] detail VC - implementing segue (save chore and pass back to previous VC in prepare(forSegue:)) [1h]
+- [ ] all chores VC - first section is my chores. [An hour]
+- [ ] all chores VC - Second one includes chores of other housemates [1h]
 two arrays, one is the user's chore array, the second is other's array.
 [To think of how to do data structure for this... o m g
-Would I use if/else statements to check of the Assignment will be my name, if so, 
-]
-    
+Would I use if/else statements to check of the Assignment will be my name, if so, ]
+   
+******* FINISHED LOCAL MVP *********
 
-Add/EditChoreViewController
+Tuesday
+
+- [ ] 
+
+DetailChoreViewController
 - Parts of the ^ = 
 1. Have a textField for the chore title [1 Hour]
 2. Button assignment: a person -> Assignment viewController [Oh jesus, a whole day?]
@@ -131,11 +150,7 @@ NextDueViewController
 
 ========
 FIREBASE STRUCTURE
-- name of the user
-- their email
-- password
-
-Is it possible to group them by email invitation? If not,
+If not,
 group id (group name is unique, there cannot be same group id)
 ^ used for putting users into the same household. 
 
@@ -150,7 +165,15 @@ group id (group name is unique, there cannot be same group id)
                     - name
                     - email
         - group #2 (id = Dwight 108)
-
+    - chores
+        - group id = huehue 
+        - group id = Dwight 108
+            - chore uid
+                - title
+                - day of the week
+                - user
+                - completed
+                    - date of beginning of week : true/false
 
 
 #### Week 3
