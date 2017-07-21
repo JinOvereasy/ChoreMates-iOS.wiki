@@ -108,14 +108,14 @@ Thursday
 AllChoresViewController 
 
 - [x] Need Service struct for every type of object [Check out Makestagram's Struct class]
-- [ ] hard coded/dummy data in the tableView . [Several hours]
+- [x] hard coded/dummy data in the tableView . [Several hours]
 
 Friday
 
 - [x] detail view controller - laid in storyboard
-- [ ] detail VC - connect outlets and actions [a few minutes]
-- [ ] detail VC - follow/real through tutorial on picker view [30m - 1h]
-- [ ] detail VC - implement own picker view [2h]
+- [x] detail VC - connect outlets and actions [a few minutes]
+- [x] detail VC - follow/real through tutorial on picker view [30m - 1h]
+- [x] detail VC - implement own picker view [2h]
 - [ ] detail VC - write logic for day button actions [1 - 2h]
 
 ####Week 3
