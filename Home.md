@@ -116,14 +116,14 @@ Friday
 - [x] detail VC - connect outlets and actions [a few minutes]
 - [x] detail VC - follow/real through tutorial on picker view [30m - 1h]
 - [x] detail VC - implement own picker view [2h]
-- [ ] detail VC - write logic for day button actions [1 - 2h]
+- [x] detail VC - write logic for day button actions [1 - 2h]
 
 ####Week 3
 
 Monday
 
-- [ ] detail VC - set up unwind segue in storyboard (refer to make notes tutorial) [30m]
-- [ ] detail VC - implementing segue (save chore and pass back to previous VC in prepare(forSegue:)) [1h]
+- [x] detail VC - set up unwind segue in storyboard (refer to make notes tutorial) [30m]
+- [x] detail VC - implementing segue (save chore and pass back to previous VC in prepare(forSegue:)) [1h]
 - [ ] all chores VC - first section is my chores. [An hour]
 - [ ] all chores VC - Second one includes chores of other housemates [1h]
 two arrays, one is the user's chore array, the second is other's array.
