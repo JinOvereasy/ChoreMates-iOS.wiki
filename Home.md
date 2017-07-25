@@ -124,8 +124,8 @@ Monday
 
 - [x] detail VC - set up unwind segue in storyboard (refer to make notes tutorial) [30m]
 - [x] detail VC - implementing segue (save chore and pass back to previous VC in prepare(forSegue:)) [1h]
-- [ ] all chores VC - first section is my chores. [An hour]
-- [ ] all chores VC - Second one includes chores of other housemates [1h]
+- [x] all chores VC - first section is my chores. [An hour]
+- [x] all chores VC - Second one includes chores of other housemates [1h]
 two arrays, one is the user's chore array, the second is other's array.
 [To think of how to do data structure for this... o m g
 Would I use if/else statements to check of the Assignment will be my name, if so, ]
