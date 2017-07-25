@@ -133,7 +133,7 @@ Would I use if/else statements to check of the Assignment will be my name, if so
 ******* FINISHED LOCAL MVP *********
 
 Tuesday
-
+- [ ] how to update chosenPersonLabel.text without using the Select button?
 - [ ] chore S - implement getChores(forGroup:) [2-3 hours]
 - [ ] chore S - implement add/editChore [2-3 hours]
 
