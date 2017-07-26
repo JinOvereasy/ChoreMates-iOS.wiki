@@ -133,16 +133,15 @@ Would I use if/else statements to check of the Assignment will be my name, if so
 ******* FINISHED LOCAL MVP *********
 
 Tuesday
-- [ ] issue - I realized that since I used Appcoda's tutorial for email log-in, I'm having trouble
-              using Makestagram's Firebase tutorial, due to differences in code implementation
 
 - [ ] chore S - implement getChores(forGroup:) [2-3 hours]
 - [ ] chore S - implement add/editChore [2-3 hours]
 
 Wednesday
 
-- [ ] chore S - implement deleteChore [2-3 hours]
-- [ ] group S - figure out how to implement group creation/joining (ask instructor to help if needed) [1h]
+- [ ] implement login with groups [4h]
+   - [ ] storyboard + outlets [1h]
+   - [ ] refactoring existing user signup [2-3h]
 
 Thursday
 
@@ -151,9 +150,9 @@ Thursday
 
 Friday
 
-- [ ] implement login with groups [4h]
-   - [ ] storyboard + outlets [1h]
-   - [ ] refactoring existing user signup [2-3h]
+- [ ] chore S - implement deleteChore [2-3 hours]
+- [ ] group S - figure out how to implement group creation/joining (ask instructor to help if needed) [1h]
+
 
 ####Week 4
 
