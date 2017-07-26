@@ -198,15 +198,15 @@ group id (group name is unique, there cannot be same group id)
     - users
         - uid
             - username: "username"
-            - group id: "name"
+            - group ID: "name"
     - groups 
-        - group #1 (id = huehue)
+        - group # 1 (ID = First)
             - user 1 uid: "username"
             - user 2 uid: "username"
-        - group #2 (id = Dwight 108)
+        - group # 2 (ID = Dwight 108)
     - chores
-        - group id = huehue 
-        - group id = Dwight 108
+        - group ID = First
+        - group ID = Dwight 108
             - chore uid
                 - title
                 - day of the week
