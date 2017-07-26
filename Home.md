@@ -195,15 +195,14 @@ group id (group name is unique, there cannot be same group id)
 ^ used for putting users into the same household. 
 
 - root
+    - users
+        - uid
+            - username: "username"
+            - group id: "name"
     - groups 
         - group #1 (id = huehue)
-            - users
-                - user 1
-                    - name
-                    - email
-                - user 2
-                    - name
-                    - email
+            - user 1 uid: "username"
+            - user 2 uid: "username"
         - group #2 (id = Dwight 108)
     - chores
         - group id = huehue 
