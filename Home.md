@@ -144,7 +144,7 @@ Wednesday
 Thursday
 
 - [ ] refactoring existing user signup [2-3h]
-    - [ ] integrating the UserService.show fxn []
+    - [x] integrating the UserService.show fxn []
 - [ ] group S - implement addUser(toGroup:) [2h]
 - [ ] chore S - implement getChores(forGroup:) [2-3 hours]
 
