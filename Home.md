@@ -208,9 +208,9 @@ group id (group name is unique, there cannot be same group id)
         - group ID = First
         - group ID = Dwight 108
             - chore uid
-                - title
-                - day of the week
+                - name / title
                 - user
+                - day of the week
                 - completed
                     - date of beginning of week : true/false
 
