@@ -206,7 +206,6 @@ group id (group name is unique, there cannot be same group id)
             - user 2 uid: "username"
         - group # 2 (ID = Dwight 108)
     - chores
-        - group ID = First
         - group ID = Dwight 108
             - chore uid
                 - name / title
@@ -214,6 +213,7 @@ group id (group name is unique, there cannot be same group id)
                 - day of the week
                 - completed
                     - date of beginning of week : true/false
+        - group ID = First
 
 
 
