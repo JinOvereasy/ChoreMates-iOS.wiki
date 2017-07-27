@@ -143,14 +143,15 @@ Wednesday
 
 Thursday
 
-- [ ] refactoring existing user signup [2-3h]
+- [x] refactoring existing user signup [2-3h]
     - [x] integrating the UserService.show fxn []
-- [ ] group S - implement addUser(toGroup:) [2h]
-- [ ] chore S - implement getChores(forGroup:) [2-3 hours]
+- [x] group S - implement addUser(toGroup:) [2h]
+- [ ] chore S - implement add/editChore [2-3 hours]
+
 
 Friday
 
-- [ ] chore S - implement add/editChore [2-3 hours]
+- [ ] chore S - implement getChores(forGroup:) [2-3 hours]
 - [ ] chore S - implement deleteChore [2-3 hours]
 - [ ] group S - figure out how to implement group creation/joining (ask instructor to help if needed) [1h]
 
