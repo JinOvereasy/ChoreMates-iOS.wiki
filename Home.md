@@ -199,21 +199,24 @@ group id (group name is unique, there cannot be same group id)
     - users
         - uid
             - username: "username"
-            - group ID: "name"
+            - group ID: "FIRS!T"
     - groups 
-        - group # 1 (ID = First)
+        - group # 1 (ID = FIRST!)
             - user 1 uid: "username"
             - user 2 uid: "username"
         - group # 2 (ID = Dwight 108)
     - chores
-        - group ID = Dwight 108
+        - group ID = FIRST!
             - chore uid
-                - name / title
+                - title
                 - user
                 - day of the week
                 - completed
                     - date of beginning of week : true/false
-        - group ID = First
+             - chore #2 uid
+             - chore #3 uid
+
+        - group ID = Second
 
 
 
