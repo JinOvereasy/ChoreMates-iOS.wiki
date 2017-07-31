@@ -146,30 +146,34 @@ Thursday
 - [x] refactoring existing user signup [2-3h]
     - [x] integrating the UserService.show fxn []
 - [x] group S - implement addUser(toGroup:) [2h]
-- [ ] chore S - implement add/editChore [2-3 hours]
 
 
 Friday
 
-- [ ] chore S - implement getChores(forGroup:) [2-3 hours]
-- [ ] chore S - implement deleteChore [2-3 hours]
-- [ ] group S - figure out how to implement group creation/joining (ask instructor to help if needed) [1h]
-
+- [ ] chore S - implement add/editChore [2-3 hours]
 
 ####Week 4
 
 Monday
+
+- [ ] chore S - implement getChoresInGroup [2-3 hours]
+- [ ] chore S - implement getOtherUsersInGroup [2-3 hours]
+- [ ] chore S - implement deleteChore [2-3 hours]
+- [ ] group S - figure out how to implement group creation/joining (ask instructor to help if needed) [1h]
+
+Tuesday
 
 - [ ] integrating FB - add/edit chore service fxn with detail chore VC [2-3h]
    - do almost all of this task in the prepare(forSegue:) function
 - [ ] integrating FB - downloading chores data in all chores VC [1-2h]
    - mostly in viewDidLoad()
 
-Tuesday
+Wednesday
 
 - [ ] deleting chores - delete button + outlet [few m]
 - [ ] deleting chores - implement local delete function [1h]
 - [ ] deleting chores - integrate with FB fxn implemented before
+
 
 **** DONE WITH MVP!! ****
 
@@ -199,7 +203,7 @@ group id (group name is unique, there cannot be same group id)
     - users
         - uid
             - username: "username"
-            - group ID: "FIRS!T"
+            - group ID: "FIRST!"
     - groups 
         - group # 1 (ID = FIRST!)
             - user 1 uid: "username"
@@ -215,7 +219,6 @@ group id (group name is unique, there cannot be same group id)
                     - date of beginning of week : true/false
              - chore #2 uid
              - chore #3 uid
-
         - group ID = Second
 
 
