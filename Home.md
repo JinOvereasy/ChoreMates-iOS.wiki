@@ -161,6 +161,7 @@ Monday
 - [ ] chore S - implement getOtherUsersInGroup [2-3 hours]
 - [ ] chore S - implement getChoresInGroup [2-3 hours]
 - [ ] chore S - implement deleteChore [2-3 hours]
+- [ ] chore S - completeChore [2-3 hours]
 
 
 Tuesday
