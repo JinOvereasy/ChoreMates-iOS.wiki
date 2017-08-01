@@ -144,22 +144,24 @@ Wednesday
 Thursday
 
 - [x] refactoring existing user signup [2-3h]
-    - [x] integrating the UserService.show fxn []
+- [x] integrating the UserService.show fxn []
 - [x] group S - implement addUser(toGroup:) [2h]
 
 
 Friday
 
-- [ ] chore S - implement add/editChore [2-3 hours]
+- [x] group S - figure out how to implement group creation/joining (ask instructor to help if needed) [1h]
+                ^ I input a textField for the user to add a groupID during SignUp
+- [x] chore S - implement add/editChore [2-3 hours]
 
 ####Week 4
 
 Monday
 
-- [ ] chore S - implement getChoresInGroup [2-3 hours]
 - [ ] chore S - implement getOtherUsersInGroup [2-3 hours]
+- [ ] chore S - implement getChoresInGroup [2-3 hours]
 - [ ] chore S - implement deleteChore [2-3 hours]
-- [ ] group S - figure out how to implement group creation/joining (ask instructor to help if needed) [1h]
+
 
 Tuesday
 
